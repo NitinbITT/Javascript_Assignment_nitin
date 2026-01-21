@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>To-Do List</h1><br>
+    <nav>
+        <div id="Add-to-do">
+            <input type="text" id="add-todo-input" placeholder="Add">
+            <button onclick="addAction()">Add</button>
+        </div>
+        <input type="text" id="searchInput" placeholder="Search">
+    </nav>
+    <select name="filter" id="filter">
+        <option value="all">All </option>
+        <option value="completed">Completed</option>
+        <option value="pending">Pending</option>
+    </select>
+    <ul id="list">
+    </ul>
+    <div class="overlay">
+        <div class="edit-box">
+            <h3>Edit Todo</h3>
+            <input type="text" id="editInput">
+            <button id="saveEdit" onclick="saveLogic()">Save</button>
+            <button id="cancelEdit" onclick="cancelLogic()">Cancel</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
