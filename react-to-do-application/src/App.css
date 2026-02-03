@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  padding: 20px;
+  background-color: #f4f4f4;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.add-todo-input {
+  padding: 8px;
+  width: 200px;
+}
+
+nav button {
+  padding: 8px 12px;
+}
+
+.filter {
+  margin-bottom: 15px;
+  padding: 6px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: white;
+  padding: 10px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #ddd;
+}
+
+.completed label{
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.pending {
+  font-weight: bold;
+}
+
+.edit {
+  background-color: #e7e7e7;
+  border: none;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.delete {
+  background-color: #ffcccc;
+  border: none;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.edit-box {
+  background: white;
+  padding: 20px;
+  width: 300px;
+  border-radius: 4px;
+}
+
+.edit-box h3 {
+  margin-bottom: 10px;
+}
+
+.edit-box input {
+  width: 95%;
+  padding: 8px;
+  margin-bottom: 10px;
+  margin-right: 10px;
+}
+
+.edit-box button {
+  padding: 6px 10px;
+  margin-right: 5px;
+}
