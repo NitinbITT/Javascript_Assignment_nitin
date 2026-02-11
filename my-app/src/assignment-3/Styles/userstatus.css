@@ -1,0 +1,49 @@
+.status-card {
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  max-width: 300px;
+  margin: 10px 0;
+  transition: 0.3s ease;
+  
+}
+
+.status-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.status-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.status-indicator {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  display: inline-block;
+  transition: 0.1s ease;
+}
+
+.status-indicator.online {
+  background-color: #34d399; 
+}
+
+.status-indicator.offline {
+  background-color: #f87171; 
+}
+
+.status-indicator.away {
+  background-color: #fbbf24; 
+}
+
+.status-info p {
+  margin: 0;
+  font-size: 1rem;
+  color: #333;
+}
