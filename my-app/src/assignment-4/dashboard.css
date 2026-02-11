@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f3f5f9;
+}
+
+.block {
+  height: 160px;
+  background: linear-gradient(135deg, #3f6edc, #274bbf);
+}
+
+.dashboard-container {
+  position: relative;
+}
+
+.dashboard {
+  position: relative;
+  margin: -80px auto 40px auto;
+  width: 85%;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  padding-bottom: 30px;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 20px;
+  background: linear-gradient(135deg, #4e7df2, #2e5bd3);
+  border-radius: 12px 12px 0 0;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  background: #1748d0;
+}
+
+.active {
+  background: #1748d0;
+}
+
+.content {
+  padding: 30px 50px;
+  text-align: center;
+}
+
+.content h1 {
+  margin-bottom: 5px;
+  color: #2c3e50;
+}
+
+.subtitle {
+  color: #6c7a89;
+  margin-bottom: 30px;
+}
+
+.card {
+  border: 1px solid #e0e6ed;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 20px;
+  text-align: left;
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+.card-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.icon-circle {
+  width: 60px;
+  height: 60px;
+  background: #eef2f7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  border-radius: 10px;
+}
+
+.btn {
+  padding: 10px 16px;
+  border: 1px solid #cfd6e4;
+  background: #f8f9fb;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #1748d0;
+}
+
+.route-info {
+  margin-top: 30px;
+  text-align: left;
+  color: #2c3e50;
+  font-weight: 500;
+}
