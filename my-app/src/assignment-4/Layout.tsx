@@ -1,8 +1,8 @@
 import Home from "./Tabs/Home.tsx";
-import Settings from "./Tabs/Reports.tsx";
+import Reports from "./Tabs/Reports.tsx";
 import Profile from "./Tabs/Profile.tsx";
 import Help from "./Tabs/Help.tsx";
-import Reports from "./Tabs/Settings.tsx";
+import Settings from "./Tabs/Settings.tsx";
 import Dashboard from "./Tabs/Dashboard.tsx";
 import {
   BrowserRouter,
